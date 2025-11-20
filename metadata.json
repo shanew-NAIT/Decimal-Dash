@@ -1,0 +1,5 @@
+{
+  "name": "Dewey's Decimal Dash",
+  "description": "A library shelving game where a helpful blue bird teaches you the Dewey Decimal System using AI-generated book titles.",
+  "requestFramePermissions": []
+}
